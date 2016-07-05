@@ -1,6 +1,3 @@
-# bDAM wireframe
-***
-
 The bDAM Panel has three major sections. If launched from Buck Launcher these will auto populate. Opening a new file also triggers population based on a best guess from the file's path. Users can manually override these options as well.
 
 ***
