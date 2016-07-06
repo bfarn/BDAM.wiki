@@ -1,0 +1,17 @@
+There are lots of ways to skin this cat. Here are some thoughts, questions and options:
+
+### Shotgun plus a custom UI:
+Shotgun is an incredible, whole-studio ecosystem used by giant studios. It's incredibly powerful, but requires training, discipline, maintenance, and more discipline. Artists need to keep a browser open at all times and remember to submit their files properly. In practice this is more stick than carrot, and it's really easy to slip outside the system.
+BUT! Shotgun is very extensible, so we could write a custom UI into Photoshop, AE, C4D etc to make it painless.
+
+
+### Assisted Discipline:
+Shotgun may be overkill. Much of what we need boils down to a well developed directory structure and workflow, plus very intentional training of new artists. Once those are developed, we can make some very simple tools to make doing the right thing easier - something like a docked Buck New, Buck Open, Buck Save panel in Photoshop and AE. Easily managed templates. Automatic file naming, that sort of thing.
+
+
+### Some Questions:
+* How willing are Buck directors and managers to learn something complicated like Shotgun?
+* How willing are we to train artists to use even a simple custom tool, and to follow up and enforce?
+* What are the biggest frustrations in managing the design phase?
+* What are the biggest frustrations in managing the animation phase?
+* What is your dream scenario for reviewing all of your artists' latest work?
