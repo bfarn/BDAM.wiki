@@ -31,9 +31,9 @@ Shotgun is a whole-studio ecosystem used by giant studios. It can handle everyth
 ## Alternatives
 * [FTrack](www.ftrack.com)
   * Ftrack is a newer competitor to Shotgun. Slightly cheaper at $20/seat/month.
-  * Haven't explored deeply, but people seem to think it's firendlier for artists
+  * Haven't explored deeply, but people seem to think it's friendlier for artists.
 * [Cage](cageapp.com)
-  * All of the project and progress tracking of Shotgun, but no asset management
+  * All of the project and progress tracking of Shotgun, but no asset management.
 * [AlienBrain](http://www.alienbrain.com/)
   * Seems to be the inverse of Cage. More about asset management and file check-in, less about project management.
 * [Cerebro](cerebrohq.com)
