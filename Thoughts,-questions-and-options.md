@@ -1,7 +1,7 @@
 There are lots of ways to skin this cat. Here are some thoughts, questions and options:
 
 ### Shotgun plus a custom UI:
-Shotgun is an incredible, whole-studio ecosystem used by giant studios. It's incredibly powerful, but requires training, discipline, maintenance, and more discipline. Artists need to keep a browser open at all times and remember to submit their files properly. In practice this is more stick than carrot, and it's really easy to slip outside the system.
+Shotgun is an incredible, whole-studio ecosystem used by giant studios. It's incredibly powerful, but requires training, discipline, maintenance, and more discipline. Artists need to keep a browser open at all times and remember to submit their files properly. In practice this is more stick than carrot, and it's really easy to slip outside the system. It's also expensive ($30/seat/month adds up quickly).
 BUT! Shotgun is very extensible, so we could write a custom UI into Photoshop, AE, C4D etc to make it painless.
 
 
@@ -25,8 +25,11 @@ Shotgun may be overkill. Much of what we need boils down to a well developed dir
 
 
 ### Design targets to hit (add to this list plz)
-Ok, with or without shotgun, what are out goals?
+Ok, with or without shotgun, what are our simplest goals?
 * Design phase for artists:
   * Dirt simple templates (ideally a browser in Photoshop / AE / Illustrator / what-have-you)
   * Assisted (or enforced) file naming and directory structure
   * One-click dailies submission with slack channel posting
+* Design phase for directors and producers:
+  * An easy/centrilized way to find the latest version of every asset/board/styleframe
+  * A consistent way to provide (and track) feedback
