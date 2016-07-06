@@ -11,6 +11,7 @@ Shotgun is a whole-studio ecosystem used by giant studios. It can handle everyth
 * Intergration plugins for all our apps
   * Including file loading, publishing, check-in and checkout, and submission for review
 * Separate interfaces for artists and directors
+* Tools for trackign third-party/sub vendors
 * Python-based extensibility
 
 ### Pros
