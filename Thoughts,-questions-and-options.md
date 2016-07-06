@@ -1,7 +1,7 @@
 There are lots of ways to skin this cat. Here are some thoughts, questions and options:
 
 ### Shotgun plus a custom UI:
-Shotgun is an incredible, whole-studio ecosystem used by giant studios. It's incredibly powerful, but requires training, discipline, maintenance, and more discipline. Artists need to keep a browser open at all times and remember to submit their files properly. In practice this is more stick than carrot, and it's really easy to slip outside the system. It's also expensive ($30/seat/month adds up quickly).
+Shotgun is a whole-studio ecosystem used by giant studios. It's powerful, but requires training, discipline, maintenance, and more discipline. Artists need to remember to submit their files properly. In practice this is more stick than carrot, and it's really easy to slip outside the system. It's also expensive ($30/seat/month adds up quickly).
 BUT! Shotgun is very extensible, so we could write a custom UI into Photoshop, AE, C4D etc to make it painless.
 
 
