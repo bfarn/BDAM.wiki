@@ -15,3 +15,18 @@ Shotgun may be overkill. Much of what we need boils down to a well developed dir
 * What are the biggest frustrations in managing the design phase?
 * What are the biggest frustrations in managing the animation phase?
 * What is your dream scenario for reviewing all of your artists' latest work?
+* Shotgun offers a lot of tools to directors and producers. Which of the following sound attractive?
+  * Browseable, filterable asset management with thumbnails and lots of columns of metadata
+  * Centralized task assignment (artists get a dashboard of assigned tasks)
+  * Easy markup of boards, renders, movies, etc.
+  * Web based asset browsing for artists
+  * Gantt charts, scheduling, progress tracking, time tracking, other producery stuff
+  * Client review web interface (not sure yet whether or not there's a self-hosting option)
+
+
+### Design targets to hit (add to this list plz)
+Ok, with or without shotgun, what are out goals?
+* Design phase for artists:
+  * Dirt simple templates (ideally a browser in Photoshop / AE / Illustrator / what-have-you)
+  * Assisted (or enforced) file naming and directory structure
+  * One-click dailies submission with slack channel posting
