@@ -1,0 +1,6 @@
+* [Home](https://github.com/bfarn/BDAM/wiki)
+* [Open Questions](https://github.com/bfarn/BDAM/wiki/Questions)
+* [Broad Strokes Approaches](https://github.com/bfarn/BDAM/wiki/Possible-Broad-Strokes-Approaches)
+* [Exploring Shotgun](https://github.com/bfarn/BDAM/wiki/Shotgun)
+* Interface Explorations
+  * [Dockable Photoshop Panel 1](https://github.com/bfarn/BDAM/wiki/BDAM-Photoshop-Dockable-Panel-Option-1)
