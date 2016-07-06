@@ -5,7 +5,7 @@
 * What's the current thinking on Shotgun - Why don't we use it?
 * How willing are Buck directors and managers to learn something complicated like Shotgun (or a custom alternative)?
 * How willing are we to commit to training staff artists and freelancers, and to follow up and enforce?
-* To what extent do we need a unified solution? Just 2D? 2D + CG living in perfect harmony? Just LA? 
+* To what extent do we need a unified solution? Just 2D? 2D + CG living in perfect harmony? Just LA? Global?
 
 ## Questions about solutions:
 * What is your dream scenario for reviewing designers' work?
