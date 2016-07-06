@@ -8,18 +8,19 @@ Shotgun is a whole-studio ecosystem used by giant studios. It can handle everyth
 * Search and filtering for all of the above
 * Screening / Review tools with notes and draw-on-the-image annotation
   * Including a web based client review portal (not sure if this is self hosted or on their servers)
-* Intergration plugins for all our apps
+* Integration plugins for all our apps
   * Including file loading, publishing, check-in and checkout, and submission for review
 * Separate interfaces for artists and directors
-* Tools for trackign third-party/sub vendors
+* Tools for tracking third-party/sub vendors' work
 * Python-based extensibility
+* Dedicated developer support team (for extra money)
 
 ### Pros
 * Sanity, discipline, efficiency, etc.
 * Proven
 * Very clear review and tracking process
 * Soup-to-nuts solution
-* Highly customizeable (So we can make friendlier, simpler tools for artists)
+* Highly customizeable (So we can make friendlier, simpler tools for artists), with developer support (for more money).
 
 ### Cons
 * Intimidating for new artists, requires training and vigilance
@@ -32,9 +33,10 @@ Shotgun is a whole-studio ecosystem used by giant studios. It can handle everyth
 * [FTrack](www.ftrack.com)
   * Ftrack is a newer competitor to Shotgun. Slightly cheaper at $20/seat/month.
   * Haven't explored deeply, but people seem to think it's friendlier for artists.
+  * No real developer support though.
 * [Cage](cageapp.com)
   * All of the project and progress tracking of Shotgun, but no asset management.
 * [AlienBrain](http://www.alienbrain.com/)
-  * Seems to be the inverse of Cage. More about asset management and file check-in, less about project management.
+  * Seems to be the inverse of Cage. More about asset management and file check-in, less about project management. Ugly interface though.
 * [Cerebro](cerebrohq.com)
   * A crazy Russian version of shotgun. Same price, but much uglier and clunkier.
