@@ -6,4 +6,4 @@ BUT! Shotgun is very extensible, so we could write a custom UI into Photoshop, A
 
 
 ### Assisted Discipline:
-Shotgun may be overkill. Much of what we need boils down to a well developed directory structure and workflow, plus very intentional training of new artists. Once those are developed, we can make some simple tools to make doing the right thing easier - something like a docked Buck New, Buck Open, Buck Save panel in Photoshop and AE. Easily managed templates. Automatic file naming, that sort of thing.
+Shotgun may be overkill. Much of what we need boils down to a well developed directory structure and workflow, plus very intentional training of new artists. Once those are developed, we can make some simple tools to make doing the right thing easier - something like a docked Buck New, Buck Open, Buck Save panel in Photoshop and AE. Easily managed templates. Automatic file naming, that sort of thing. With files in the right with the right names, review would still be a manual process, but much less painful.
