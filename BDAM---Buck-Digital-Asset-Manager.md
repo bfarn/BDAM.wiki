@@ -1,0 +1,1 @@
+Welcome to the BDAM wiki. It turns out that this project means something different to everyone. We can collect and develop those ideas here.
