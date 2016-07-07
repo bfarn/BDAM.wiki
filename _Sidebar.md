@@ -1,6 +1,6 @@
 * [Home](https://github.com/bfarn/BDAM/wiki)
 * [Open Questions and Goals](https://github.com/bfarn/BDAM/wiki/Questions-and-Goals)
 * [Potential Approaches](https://github.com/bfarn/BDAM/wiki/Possible-Broad-Strokes-Approaches)
-* [Potential Directory Structures](https://github.com/bfarn/BDAM/wiki/Directory-Structures)
 * [Exploring Shotgun](https://github.com/bfarn/BDAM/wiki/Shotgun)
 * [Cost Estimates](https://github.com/bfarn/BDAM/wiki/Cost-Estimates)
+* [Potential Directory Structures](https://github.com/bfarn/BDAM/wiki/Directory-Structures)
