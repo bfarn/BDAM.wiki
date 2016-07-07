@@ -3,5 +3,4 @@
 * [Potential Approaches](https://github.com/bfarn/BDAM/wiki/Possible-Broad-Strokes-Approaches)
 * [Potential Directory Structures](https://github.com/bfarn/BDAM/wiki/Directory-Structures)
 * [Exploring Shotgun](https://github.com/bfarn/BDAM/wiki/Shotgun)
-* Wireframes (ignore for now)
-  * [Dockable Photoshop Panel 1](https://github.com/bfarn/BDAM/wiki/BDAM-Photoshop-Dockable-Panel-Option-1)
+* [Cost Estimates](https://github.com/bfarn/BDAM/wiki/Cost-Estimates)
