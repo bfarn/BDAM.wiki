@@ -15,3 +15,5 @@ We need a better directory structure, especially in the design phase, to minimiz
           * [Artist Name]
   * Ref
     * ...Various things
+
+***
