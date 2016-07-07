@@ -11,6 +11,7 @@ Even a great file structure falls apart if nobody uses it. With good rules in pl
 * A Photoshop toolbar for saving, posting to dailies, and posting to slack
 * A simple browser for job-specific templates
 * A simple browser for job-specific common assets (Like color palettes, brushes, grain textures etc.)
+* Some kind of tool (TBD) for directors to easily browse the latest versions of all assets.
 
 ### Some kind of custom, non-Shotgun asset manager
-The CG dept in LA already has one of these, and it works pretty well. Maybe we can build something similar.
+The CG dept in LA already has one of these, and it works pretty well. Maybe we just need a 2D version.
