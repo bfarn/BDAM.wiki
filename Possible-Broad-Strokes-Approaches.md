@@ -10,8 +10,8 @@ Shotgun may be overkill. Maybe all we need is a better directory structure and n
 Even a great file structure falls apart if nobody uses it. With good rules in place, a simple tool set can help keep artists on the same page. Current ideas include:
 * A Photoshop toolbar for saving, posting to dailies, and posting to slack
 * A simple browser for job-specific templates
-* A simple browser for job-specific common assets (Like color palettes, brushes, grain textures etc.)
-* Some kind of tool (TBD) for directors to easily browse the latest versions of all assets.
+* A simple browser for job-specific common assets (Like color palettes, brushes, textures etc.)
+* Some kind of tool (TBD) for directors to easily browse the latest versions of all assets
 
 ### Some kind of custom, non-Shotgun asset manager
 The CG dept in LA already has one of these, and it works pretty well. Maybe we just need a 2D version.
